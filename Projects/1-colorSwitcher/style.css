@@ -1,0 +1,35 @@
+
+
+span{
+    display: block;
+}
+
+.canvas {
+    padding: 5px 0;
+    margin: 100px auto 100px;
+    width: 80%;
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+.button {
+    width: 100px;
+    height: 100px;
+    border: solid black 2px;
+    display: inline-block;
+    margin: 0 20px;
+    cursor: pointer;
+}
+  
+#grey{
+    background-color: gray;
+}
+#white{
+    background-color: white;
+}
+#blue{
+    background-color: blue;
+}
+#yellow{
+    background-color: yellow;
+}
